@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="389dp"
+        android:layout_height="78dp"
+        android:text="ENJOY FOR THE LOVE OF THE GAME, LOVE IT, FEEL IT!"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="248dp"
+        android:layout_height="43dp"
+        android:text="Welcome To The Best LiveStreamApp"
+        android:textColor="?android:attr/colorPressedHighlight"
+        tools:layout_editor_absoluteX="31dp"
+        tools:layout_editor_absoluteY="29dp" />
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="128dp"
+        android:layout_height="40dp"
+        android:text="1. Watch LiveStreams"
+        tools:layout_editor_absoluteX="51dp"
+        tools:layout_editor_absoluteY="81dp" />
+
+    <TextView
+        android:id="@+id/textView3"
+        android:layout_width="259dp"
+        android:layout_height="26dp"
+        android:text="2. Watch Highlights"
+        tools:layout_editor_absoluteX="49dp"
+        tools:layout_editor_absoluteY="131dp" />
+
+    <TextView
+        android:id="@+id/textView4"
+        android:layout_width="140dp"
+        android:layout_height="37dp"
+        android:text="3.Follow Live Matches"
+        tools:layout_editor_absoluteX="50dp"
+        tools:layout_editor_absoluteY="171dp" />
+
+    <TextView
+        android:id="@+id/textView5"
+        android:layout_width="183dp"
+        android:layout_height="35dp"
+        android:text="4.Watch Pre Match Analysis"
+        tools:layout_editor_absoluteX="50dp"
+        tools:layout_editor_absoluteY="215dp" />
+
+    <TextView
+        android:id="@+id/textView6"
+        android:layout_width="212dp"
+        android:layout_height="37dp"
+        android:text="5. Watch Post Match interviews"
+        tools:layout_editor_absoluteX="49dp"
+        tools:layout_editor_absoluteY="258dp" />
+
+    <Button
+        android:id="@+id/button"
+        android:layout_width="189dp"
+        android:layout_height="0dp"
+        android:text="LOGIN TO USE APP"
+        tools:layout_editor_absoluteX="102dp"
+        tools:layout_editor_absoluteY="505dp" />
+
+    <TextView
+        android:id="@+id/textView7"
+        android:layout_width="503dp"
+        android:layout_height="79dp"
+        android:text="Get entertained by all leagues and all exciting players in the world!"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:layout_editor_absoluteY="420dp" />
+
+    <EditText
+        android:id="@+id/editTextText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="text"
+        android:text="Follow us on:"
+        tools:layout_editor_absoluteX="98dp"
+        tools:layout_editor_absoluteY="579dp" />
+
+    <Button
+        android:id="@+id/button2"
+        android:layout_width="84dp"
+        android:layout_height="36dp"
+        android:text="x"
+        tools:layout_editor_absoluteX="33dp"
+        tools:layout_editor_absoluteY="644dp" />
+
+    <Button
+        android:id="@+id/button3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="instagram"
+        tools:layout_editor_absoluteX="121dp"
+        tools:layout_editor_absoluteY="636dp" />
+
+    <Button
+        android:id="@+id/button4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tiktok"
+        tools:layout_editor_absoluteX="254dp"
+        tools:layout_editor_absoluteY="637dp" />
+
+    <TextView
+        android:id="@+id/textView8"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Developer: Benardo"
+        tools:layout_editor_absoluteX="130dp"
+        tools:layout_editor_absoluteY="697dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
